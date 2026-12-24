@@ -1,89 +1,36 @@
-# Portfolio — Haed Tavakkoli-Moghaddam  
-**Data Analyst | Business Analyst | BI Analyst**
+# Haed Tavakkoli-Moghaddam | Industrial optimization & reliability
 
-I specialize in transforming data into clear insights that support business and
-decision-making. My work focuses on SQL analytics, data cleaning, KPI design,
-and dashboarding using Python and Tableau.
+Professional portfolio of an industrial engineering researcher with a PhD in Computer Science (IMT Atlantique, 2025), specializing in operations research, production scheduling, reliability and industrial AI.
 
----
+## Featured work
 
-## ⭐ Featured Project: Nutrain — End-to-End Coaching & Fitness Analytics
+- [Integrated production and transport scheduling](https://github.com/riptron1274/integrated-production-transport-milp): in a reproducible synthetic six-panel example, an additional rack reduces total installation lateness from 27 to zero time units without changing production makespan (15).
+- [Selective assembly for circular manufacturing](https://github.com/riptron1274/hydrogen-valve-selective-assembly): synthetic optimization case with 14 recovered components among 30 component slots and a modeled cost reduction of 17.3%.
+- [Adaptive assembly-line balancing with cobot failure prediction](https://doi.org/10.1016/j.ifacol.2025.09.007): first-author IFAC-PapersOnLine research (2025).
+- [Predictive-to-prescriptive maintenance](https://github.com/riptron1274/predictive-maintenance-optimizer): chronological benchmark on real compressor data; one of two held-out failures warned 15.5 hours in advance. False-alert burden led to a monitor-only recommendation, not automatic work orders. This is a limited benchmark, not an industrial deployment.
 
-**End-to-end analytics platform built completely from scratch using Python and Tableau.**
+Industrial experience at MAPNA contributed to a measured 16% average reduction in unplanned downtime (quarterly measurements over one year). The separate 14–22% cycle-time reduction reported from doctoral research refers to computational experiments, not factory outcomes. The two portfolio optimization studies are synthetic examples.
 
-- Generated realistic synthetic data for **25 users over 6 months**
-- Modeled nutrition, training, and body-metric behavior
-- Designed KPIs for calorie adherence, macro balance, training volume, and progress
-- Built interactive dashboards with **30 / 90 / 180-day analysis windows**
-- Focused on coaching, performance tracking, and decision support
+## Additional analytics and dashboards
 
-🔗 **Dashboards:** 1.[Nutrition Dashboard](https://public.tableau.com/views/NutritionDashboard_17702078926330/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) 
-                    2.[User Progress Dashboard](https://public.tableau.com/views/UserProgressDashboard/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) 
-                    3.[Training Analytics Dashboard](https://public.tableau.com/views/UserTrainingDashboard_17702076139490/Dashboard2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) 
-📁 **Code & Documentation:** [View on GitHub](Projects/_Nutrain (Original))
+- [Nutrain](Projects/_Nutrain%20(Original)): synthetic fitness analytics, Python and Tableau.
+- [Layoffs](Projects/Layoffs%20Project): SQL cleaning and exploratory analysis.
+- [Parks & Recreation](Projects/Parks%20and%20Rec): fictional relational database and SQL analysis.
+- [Airbnb](Projects/Airbnb): Tableau rental-market analysis.
 
----
+All existing project assets remain in the repository.
 
-## 🧹 SQL Data Cleaning & Analysis — Layoffs Dataset
+## Preview locally
 
-**Real-world SQL data cleaning and exploratory analysis using MySQL.**
+The site is static and requires no build process, package manager or external fonts. From the repository root:
 
-- Built a reproducible SQL cleaning pipeline using staging tables
-- Removed duplicates with `ROW_NUMBER()` and window functions
-- Standardized company names, industries, countries, and dates
-- Handled null and missing values through JOIN-based imputation
-- Performed exploratory analysis on layoffs by company, industry, country, and time
-- Created rolling monthly totals and top-N company rankings per year
+```bash
+python -m http.server 8000
+```
 
-🔗 **Project:** [View on GitHub](https://github.com/riptron1274/Haed.github.io/tree/3b6aec3755fc48e2d41f3524121d50da3ec8ad15/Projects/Layoffs%20Project)
+Open http://localhost:8000. GitHub Pages can serve the existing branch and root directory as before.
 
----
+## Contact
 
-## 🏛 SQL Analysis — Parks & Recreation Dataset
-
-**Relational SQL analysis project using a fictional organizational dataset.**
-
-- Designed and populated relational tables from scratch
-- Performed joins across employee, salary, and department tables
-- Used aggregations, filtering, subqueries, and CASE statements
-- Applied window functions for ranking and rolling calculations
-- Implemented CTEs, temporary tables, stored procedures, and triggers
-- Demonstrated advanced SQL features including events and automation
-
-🔗 **Project:** [View on GitHub](https://github.com/riptron1274/Haed.github.io/tree/3b6aec3755fc48e2d41f3524121d50da3ec8ad15/Projects/Parks%20and%20Rec)
-
----
-
-## 🏘 Airbnb Market Analysis Dashboard
-
-**Exploratory analysis and dashboarding project focused on rental market insights.**
-
-- Analyzed Airbnb listings to understand pricing and availability patterns
-- Explored demand drivers across location, room type, and listing attributes
-- Built interactive dashboards to compare markets and identify trends
-- Translated data insights into actionable business conclusions
-
-🔗 **Dashboard & Code:** [View Project](https://public.tableau.com/views/BuyandRentHomeinAirbnb/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-
----
-
-## 🛠 Tools & Skills
-
-- **SQL (MySQL):** data cleaning, joins, window functions, CTEs, analytics
-- **Python:** pandas, numpy, synthetic data generation
-- **BI & Visualization:** Tableau
-- **Analytics:** KPI design, exploratory analysis, trend analysis
-- **Communication:** insight storytelling and decision support
-
----
-
-## 📬 Contact
-
-- **Email:** htavakkolimoghaddam@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/htmoghaddam/  
-- **GitHub Pages Portfolio:** https://github.com/riptron1274/Haed.github.io
-
----
-
-*This repository serves as my professional portfolio.  
-All datasets are either synthetic or publicly available and used for educational purposes.*
+- [LinkedIn](https://www.linkedin.com/in/htmoghaddam/)
+- [GitHub](https://github.com/riptron1274)

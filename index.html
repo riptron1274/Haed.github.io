@@ -1,254 +1,346 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Haed Tavakkoli-Moghaddam — Data & Business Analyst</title>
-  <meta name="description" content="Portfolio of Haed Tavakkoli-Moghaddam: data analysis, business analysis, dashboards, SQL, Python." />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haed Tavakkoli-Moghaddam | Industrial Optimization &amp; Reliability</title>
+  <meta name="description" content="Haed Tavakkoli-Moghaddam, PhD: industrial engineering research, operations research, reliability engineering, predictive maintenance, production scheduling and industrial AI. Selected projects and research.">
+  <meta property="og:title" content="Haed Tavakkoli-Moghaddam | Industrial Optimization &amp; Reliability">
+  <meta property="og:description" content="Industrial decision support through optimization, reliability analysis and machine learning.">
+  <meta name="theme-color" content="#122b34">
   <style>
-    :root { --max: 980px; --radius: 16px; }
-    body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; line-height: 1.55; }
-    a { color: inherit; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 28px 18px 60px; }
-    .nav { display:flex; justify-content: space-between; align-items:center; gap:12px; position: sticky; top: 0; padding: 14px 18px; background: rgba(255,255,255,.85); backdrop-filter: blur(10px); border-bottom: 1px solid #eee; }
-    .nav .links { display:flex; gap:14px; flex-wrap: wrap; font-size: 14px; color:#333; }
-    .badge { font-size: 12px; border:1px solid #e7e7e7; padding:6px 10px; border-radius: 999px; background:#fafafa; }
-    .hero { padding: 34px 0 18px; display:grid; grid-template-columns: 1.4fr .6fr; gap: 18px; align-items: start; }
-    .h1 { font-size: 40px; line-height:1.1; margin: 0 0 10px; letter-spacing: -0.5px;}
-    .lead { color:#444; margin: 0 0 18px; font-size: 16px; }
-    .cta { display:flex; gap:10px; flex-wrap: wrap; }
-    .btn { display:inline-block; padding: 10px 14px; border-radius: 999px; border:1px solid #222; background:#111; color:#fff; font-size: 14px; }
-    .btn.alt { background:#fff; color:#111; border-color:#ddd; }
-    .card { border:1px solid #eee; border-radius: var(--radius); padding: 16px; background:#fff; }
-    .grid { display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .sec { margin-top: 22px; }
-    .sec h2 { font-size: 18px; margin: 0 0 10px; }
-    .muted { color:#555; font-size: 14px; }
-    .pillrow { display:flex; gap:8px; flex-wrap: wrap; margin-top: 10px; }
-    .proj h3 { margin: 0 0 6px; font-size: 16px; }
-    .proj p { margin: 0 0 10px; color:#444; font-size: 14px; }
-    .proj .meta { display:flex; gap:10px; flex-wrap: wrap; font-size: 13px; color:#555; }
-    .proj .meta a { text-decoration: underline; }
-    .footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid #eee; font-size: 13px; color:#666; display:flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-    @media (max-width: 820px){
-      .hero { grid-template-columns: 1fr; }
-      .grid { grid-template-columns: 1fr; }
-      .h1 { font-size: 34px; }
+    :root {
+      color-scheme: light; --ink:#142e38; --muted:#49606a; --accent:#006751;
+      --paper:#f6f7f3; --white:#fff; --line:#d7e1dc; --dark:#122b34;
+      --max:1160px; --r:18px; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      scroll-behavior:smooth; scroll-padding-top:90px;
     }
+    * {box-sizing:border-box}
+    body {margin:0;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.55}
+    a {color:var(--accent);text-underline-offset:3px}
+    a:focus-visible {outline:3px solid #d28500;outline-offset:4px;border-radius:4px}
+    a:hover {color:#004739}
+    h1,h2,h3,p {margin-top:0}
+    h1,h2,h3 {line-height:1.15;letter-spacing:-.03em}
+    .wrap {max-width:var(--max);padding-inline:32px;margin-inline:auto}
+    .skip {position:absolute;top:-150px;left:8px;background:var(--white);padding:10px;z-index:10}
+    .skip:focus {top:8px}
+    header {position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+    .nav {min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand {display:flex;align-items:center;gap:10px;font-weight:750;color:var(--ink);text-decoration:none;font-size:15px}
+    .monogram {display:grid;place-items:center;width:37px;height:37px;border-radius:9px;color:white;background:var(--dark);font-size:13px;letter-spacing:.04em}
+    nav {display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+    nav a {color:var(--ink);font-size:14px;font-weight:650;text-decoration:none}
+    nav a:hover {text-decoration:underline}
+    .eyebrow {color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:.13em;font-weight:800;margin-bottom:15px}
+    .hero {padding-block:74px 52px}
+    .hero-grid {display:grid;grid-template-columns:1.22fr .78fr;gap:56px;align-items:center}
+    h1 {font-size:clamp(2.45rem,5vw,4.35rem);margin-bottom:20px;max-width:700px}
+    .lead {font-size:clamp(1rem,1.8vw,1.17rem);line-height:1.65;color:var(--muted);max-width:650px;margin-bottom:24px}
+    .identity {font-size:1.16rem;font-weight:720;margin-bottom:9px}
+    .buttons {display:flex;gap:12px;flex-wrap:wrap}
+    .button {display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:10px 18px;font-weight:750;background:var(--accent);color:white;text-decoration:none;border:1px solid var(--accent);border-radius:8px;font-size:14px}
+    .button:hover {background:#004739;color:white}
+    .button.secondary {background:transparent;color:var(--ink);border-color:#9caca8}
+    .button.secondary:hover {background:#e5eee8}
+    .meta {font-size:14px;color:var(--muted);margin:18px 0 0}
+    .hero-card {background:var(--dark);border-radius:22px;padding:32px;color:#f9fff9;position:relative;overflow:hidden}
+    .hero-card .eyebrow {color:#9fe0c8}
+    .hero-card h2 {font-size:1.6rem;line-height:1.16;max-width:300px;margin-bottom:24px}
+    .flow {display:grid;gap:10px}
+    .flow div {display:flex;gap:14px;align-items:center;border:1px solid #547074;border-radius:10px;padding:13px 15px}
+    .flow span {font:700 .85rem ui-monospace,SFMono-Regular,Consolas,monospace;color:#9fe0c8}
+    .flow strong {display:block;font-size:.95rem;letter-spacing:-.01em}
+    .flow small {display:block;color:#cadad8;font-size:.82rem}
+    .metrics {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-bottom:68px}
+    .metric {background:var(--white);padding:24px}
+    .metric strong {display:block;font-size:clamp(1.7rem,3vw,2.55rem);line-height:1.12;letter-spacing:-.055em;font-variant-numeric:tabular-nums;margin:4px 0 9px}
+    .metric p {color:var(--muted);font-size:14px;margin:0}
+    .tag {display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#155e4b;background:#e4f2e9;border-radius:5px;padding:4px 7px;line-height:1.35}
+    .tag.research {background:#e7edf5;color:#354e6e}
+    .tag.synthetic {background:#f5ecd9;color:#754a0c}
+    section.block {padding-block:0 66px}
+    .heading {display:flex;justify-content:space-between;gap:28px;align-items:end;margin-bottom:24px}
+    .heading h2 {font-size:clamp(1.75rem,3vw,2.55rem);margin:0}
+    .heading p {color:var(--muted);max-width:440px;margin:0;font-size:15px}
+    .grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .card {display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:25px;min-width:0}
+    .card h3 {font-size:1.4rem;margin:14px 0 10px}
+    .card p {color:var(--muted);margin-bottom:16px;font-size:15px}
+    .card .actions {display:flex;flex-wrap:wrap;gap:14px;margin-top:auto;padding-top:16px}
+    .actions a {font-weight:750;font-size:14px}
+    .tools {display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+    .tools span {font-size:12px;color:#40565e;background:#f0f3f0;padding:4px 8px;border-radius:4px}
+    .chart {border:1px solid var(--line);background:#f7f9f7;border-radius:12px;padding:14px;margin:0 0 15px}
+    .chart .label {font-weight:700;font-size:12px;color:var(--muted);margin:0 0 9px}
+    .chart-row {display:grid;grid-template-columns:65px minmax(0,1fr) 32px;gap:8px;align-items:center;font-size:13px;margin:8px 0;font-weight:650}
+    .track {height:13px;border-radius:4px;background:#dce7e1;position:relative}
+    .track span {display:block;height:100%;border-radius:4px;background:#537581}
+    .track.zero::before {content:"";position:absolute;left:0;top:0;width:4px;height:100%;border-radius:3px;background:var(--accent)}
+    .subnote {font-size:12px!important;margin:10px 0 0!important}
+    .big-result {display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:0 0 14px;padding:16px;background:#e6f4eb;border-radius:10px}
+    .big-result b {font-size:2rem;color:#005542;line-height:1.1;letter-spacing:-.05em}
+    .big-result span {color:#246249;font-size:13px;font-weight:650;flex:1}
+    .compact {display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .compact .card {padding:18px}
+    .compact .card h3 {font-size:1.06rem;margin:0 0 8px}
+    .compact .card p {font-size:14px;margin-bottom:0}
+    .details {margin-top:18px;background:#edf2ed;border:1px solid var(--line);border-radius:14px;padding:0 20px}
+    summary {font-weight:750;cursor:pointer;padding:18px 0;color:var(--ink)}
+    .details .compact {padding-bottom:18px}
+    .experience {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .experience h3 {margin-top:0;margin-bottom:8px}
+    .experience .role {font-weight:750;color:var(--accent);margin-bottom:14px}
+    .experience ul {padding-left:20px;margin:0;color:var(--muted);font-size:15px}
+    .experience li+li {margin-top:8px}
+    .skill-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .skill-grid .card h3 {margin:0 0 9px;font-size:1.12rem}
+    .skill-grid .card p {margin:0}
+    .education {border-block:1px solid var(--line);padding-block:16px;display:grid;gap:12px;font-size:15px}
+    .education p {margin:0;color:var(--muted)}
+    .education strong {color:var(--ink)}
+    .edu-row {display:grid;grid-template-columns:1fr 2fr;gap:12px}
+    .contact {background:var(--dark);color:white;padding-block:42px}
+    .contact .wrap {display:flex;align-items:center;justify-content:space-between;gap:32px}
+    .contact h2 {font-size:clamp(1.7rem,3vw,2.45rem);margin-bottom:10px}
+    .contact p {max-width:650px;color:#cadad8;margin:0}
+    .contact .button {background:#b4ebcf;color:#153a2f;border-color:#b4ebcf;white-space:nowrap}
+    .contact .button:hover {background:#d4f5e1}
+    .contact .button.secondary {background:none;border-color:#b4ebcf;color:#f0fff8}
+    .contact .button.secondary:hover {background:#294b4e}
+    footer {padding-block:20px;color:var(--muted);font-size:13px}
+    footer .wrap {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:850px) {
+      :root {scroll-padding-top:120px}
+      .wrap {padding-inline:24px}
+      .hero-grid {grid-template-columns:1fr;gap:24px}
+      .hero {padding-block:48px 30px}
+      .hero-card {padding:24px}
+      .hero-card h2 {max-width:100%;margin-bottom:18px}
+      .metrics {margin-bottom:46px}
+      .metric {padding:17px}
+      .heading {display:block}
+      .heading h2 {margin-bottom:9px}
+      section.block {padding-bottom:46px}
+    }
+    @media(max-width:560px) {
+      :root {scroll-padding-top:135px}
+      .wrap {padding-inline:18px}
+      .nav {align-items:flex-start;flex-direction:column;justify-content:center;gap:9px;padding-block:10px}
+      nav {gap:16px;row-gap:7px}
+      nav a {font-size:13px;min-height:30px;display:inline-flex;align-items:center}
+      .brand {font-size:14px}
+      .monogram {height:30px;width:30px}
+      .hero {padding-top:35px}
+      .hero-card {padding:20px}
+      .metrics,.grid,.compact,.experience,.skill-grid {grid-template-columns:1fr}
+      .metric {display:grid;grid-template-columns:1fr;gap:2px}
+      .metric .tag {justify-self:start}
+      .card {padding:20px}
+      .contact .wrap {align-items:flex-start;flex-direction:column;gap:24px}
+      .edu-row {grid-template-columns:1fr;gap:3px}
+      .details {padding-inline:14px}
+      .details .card {padding:15px}
+    }
+    @media(prefers-reduced-motion:reduce) { :root {scroll-behavior:auto} }
   </style>
 </head>
-
 <body>
-  <div class="nav">
-    <div style="display:flex; align-items:center; gap:10px;">
-      <strong>Haed Tavakkoli-Moghaddam</strong>
-      <span class="badge">Data & Business Analyst</span>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#main"><span class="monogram" aria-hidden="true">HT</span>Haed Tavakkoli-Moghaddam</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-    <div class="links">
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </div>
-
-  <main class="wrap">
-    <!-- HERO -->
-    <section class="hero">
-      <div>
-        <h1 class="h1">Turning data into business decisions.</h1>
-        <p class="lead">
-        Data Analyst / Business Analyst with experience in <b>SQL</b>, <b>Python</b>, and <b>Tableau</b>,
-        delivering analytical and predictive insights for operational and industrial systems.
-        Experienced in translating complex data into actionable recommendations that improve
-        performance, efficiency, and decision-making.
-        </p>
-        <div class="cta">
-          <a class="btn" href="https://drive.google.com/file/d/1X6s7OnSVTGRpJ9VZU1TVJLeOcMDDaxbg/view?usp=drive_link" target="_blank" rel="noopener">Download CV</a>
-          <a class="btn alt" href="https://www.linkedin.com/in/htmoghaddam/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn alt" href="https://github.com/riptron1274/Haed.github.io" target="_blank" rel="noopener">GitHub</a>
-        </div>
-
-        <div class="pillrow" style="margin-top:16px;">
-          <span class="badge">SQL</span>
-          <span class="badge">Excel</span>
-          <span class="badge">Tableau</span>
-          <span class="badge">Python (pandas)</span>
-          <span class="badge">KPI Design</span>
-        </div>
-      </div>
-
-      <aside class="card">
-        <h2 style="margin:0 0 8px; font-size:16px;">Quick highlights</h2>
-        <div class="muted">
-          <ul style="margin:0; padding-left: 18px;">
-            <li>Dashboards for revenue, margin, churn, and operations</li>
-            <li>Clean storytelling: problem → insight → recommendation</li>
-            <li>Comfortable with stakeholders & decision-making</li>
-          </ul>
-        </div>
-      </aside>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="sec" id="projects">
-      <h2>Projects</h2>
-      <div class="grid">
-        <!-- Project 1 -->
-        <div class="card proj">
-          <h3>End-to-End Coaching & Fitness Analytics Platform</h3>
-          <p>
-            Designed and built a complete analytics solution from scratch by generating 
-            realistic synthetic data for <b>25 users over 6 months</b> using <b>Python</b>. 
-            Defined core KPIs for nutrition adherence, training volume, and body metrics, 
-            and developed interactive <b>Tableau dashboards</b> with 30-, 90-, and 180-day 
-            analysis windows to support coaching and performance decisions. <br/>
-            This project mirrors how I approach analytics problems in real business settings.
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Industrial engineering · Operations research</p>
+            <h1 id="hero-title">Better decisions for resilient industrial systems.</h1>
+            <p class="identity">Haed Tavakkoli-Moghaddam, PhD</p>
+            <p class="lead">
+              I combine mathematical optimization, reliability engineering and machine learning to turn operational data into practical production and maintenance decisions.
             </p>
-          <div class="meta">
-            <span>Tools: Python (pandas, numpy), Tableau</span>
-            <a href="https://github.com/riptron1274/Haed.github.io/tree/2c7257f8b1af2a7cc4b96f332dd7444c1792a90d/Projects/_Nutrain%20(Original)" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://public.tableau.com/views/NutritionDashboard_17702078926330/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank" rel="noopener">Nutrition</a>
-            <a href="https://public.tableau.com/views/UserProgressDashboard/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank" rel="noopener">Progress</a>
-            <a href="https://public.tableau.com/views/UserTrainingDashboard_17702076139490/Dashboard2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank" rel="noopener">Training</a>
+            <div class="buttons">
+              <a class="button" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+              <a class="button secondary" href="https://www.linkedin.com/in/htmoghaddam/">LinkedIn <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="meta">Based in Nantes, France · Open to English-speaking engineering and applied research roles in Europe</p>
           </div>
+          <aside class="hero-card" aria-label="My approach">
+            <p class="eyebrow">How I work</p>
+            <h2>From equipment data to operational decisions.</h2>
+            <div class="flow">
+              <div><span>01</span><div style="display:block;border:0;padding:0"><strong>Understand</strong><small>Data, failure patterns and constraints</small></div></div>
+              <div><span>02</span><div style="display:block;border:0;padding:0"><strong>Predict</strong><small>Equipment availability and risk</small></div></div>
+              <div><span>03</span><div style="display:block;border:0;padding:0"><strong>Optimize</strong><small>Scheduling, resources and trade-offs</small></div></div>
+              <div><span>04</span><div style="display:block;border:0;padding:0"><strong>Evaluate</strong><small>Feasibility, cost and performance</small></div></div>
+            </div>
+          </aside>
         </div>
+      </section>
 
-        <!-- Project 2 -->
-        <div class="card proj">
-          <h3>SQL Analysis Project — Parks & Recreation Dataset</h3>
-          <p>
-            Created and analyzed a relational SQL database from scratch using a fictional
-            Parks & Recreation dataset. Designed tables, populated data, and performed
-            advanced SQL queries to explore employee demographics, salaries, departments,
-            and organizational insights.
-            </p>
-          <div class="meta">
-            <span>Tools: SQL (MySQL)</span>
-            <a href="https://github.com/riptron1274/Haed.github.io/tree/c4c2b855ee65eaaed85aa74f14c9c7e987803f54/Projects/Parks%20and%20Rec" target="_blank" rel="noopener">GitHub</a>
+      <section class="metrics" aria-label="Selected evidence">
+        <article class="metric">
+          <span class="tag">Industrial experience</span>
+          <strong>16%</strong>
+          <p>Average reduction in unplanned downtime contributed to at MAPNA; measured quarterly over one year.</p>
+        </article>
+        <article class="metric">
+          <span class="tag research">PhD experiments</span>
+          <strong>14–22%</strong>
+          <p>Cycle-time reduction in computational experiments involving adaptive assembly-line optimization.</p>
+        </article>
+        <article class="metric">
+          <span class="tag synthetic">Synthetic case study</span>
+          <strong>27 → 0</strong>
+          <p>Total installation lateness after adding a rack; production makespan remained 15 time units.</p>
+        </article>
+      </section>
+
+      <section class="block" id="projects" aria-labelledby="project-title">
+        <div class="heading">
+          <h2 id="project-title">Selected engineering projects</h2>
+          <p>Models, research and decision support built around concrete operational questions. Synthetic examples are clearly identified.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div><span class="tag synthetic">Reproducible synthetic study</span></div>
+            <h3>Integrated production &amp; transport scheduling</h3>
+            <p>Can a transport bottleneck make an otherwise feasible production schedule late? A mixed-integer model jointly schedules production, installation and limited rack capacity.</p>
+            <div class="chart" role="group" aria-label="Total installation lateness: one rack 27 time units, two racks 0. Production makespan remains 15 time units.">
+              <p class="label">Total installation lateness · time units</p>
+              <div class="chart-row"><span>1 rack</span><div class="track" aria-hidden="true"><span style="width:100%"></span></div><b>27</b></div>
+              <div class="chart-row"><span>2 racks</span><div class="track zero" aria-hidden="true"></div><b>0</b></div>
+              <p class="subnote">Production makespan: 15 → 15 time units.</p>
+            </div>
+            <p>Example with six panels, verified feasibility checks and reproducible sensitivity results. This is not a measured plant outcome.</p>
+            <div class="tools"><span>Python</span><span>MILP</span><span>SciPy / HiGHS</span><span>Scheduling</span><span>Regression tests</span></div>
+            <div class="actions"><a href="https://github.com/riptron1274/integrated-production-transport-milp">Code &amp; case study</a></div>
+          </article>
+          <article class="card">
+            <div><span class="tag synthetic">Reproducible synthetic study</span></div>
+            <h3>Selective assembly for circular manufacturing</h3>
+            <p>How can recovered components be reused while meeting assembly requirements? A mixed-integer model chooses new and recovered hydrogen-valve components to minimize modeled cost.</p>
+            <div class="big-result"><b>17.3%</b><span>modeled cost reduction in a synthetic example</span></div>
+            <div class="big-result"><b>14 / 30</b><span>component slots assigned recovered parts across ten assemblies</span></div>
+            <p>Demonstrates a component-selection trade-off, not measured savings or environmental impact in an operating factory.</p>
+            <div class="tools"><span>Python</span><span>MILP</span><span>Component reuse</span><span>Cost optimization</span></div>
+            <div class="actions"><a href="https://github.com/riptron1274/hydrogen-valve-selective-assembly">Code &amp; case study</a></div>
+          </article>
+          <article class="card">
+            <div><span class="tag research">Published research · 2025</span></div>
+            <h3>Adaptive assembly-line balancing with cobot failure prediction</h3>
+            <p>First-author IFAC-PapersOnLine research integrating predicted cobot availability into an assembly-line balancing model that accounts for setup times.</p>
+            <p>The central question: how can equipment failure information influence task assignment and scheduling, rather than remain a standalone prediction?</p>
+            <div class="tools"><span>Human–robot collaboration</span><span>MILP</span><span>Failure prediction</span><span>Setup times</span></div>
+            <div class="actions"><a href="https://doi.org/10.1016/j.ifacol.2025.09.007">Read the paper</a></div>
+          </article>
+          <article class="card">
+            <div><span class="tag research">Held-out real-data benchmark</span></div>
+            <h3>From predictive to prescriptive maintenance</h3>
+            <p>Evaluated a failure-warning workflow on real compressor data, using chronological validation to assess the practical trade-off between advance warning and false alarms.</p>
+            <div class="big-result"><b>1 / 2</b><span>held-out failures warned, with 15.5 hours of lead time for the detected failure</span></div>
+            <p>The false-alert burden led to a monitor-only recommendation, not automatic work orders. A small held-out sample limits generalization; this is a benchmark, not an industrial deployment.</p>
+            <div class="tools"><span>Reliability</span><span>Time-aware validation</span><span>Maintenance planning</span></div>
+            <div class="actions"><a href="https://github.com/riptron1274/predictive-maintenance-optimizer">Code &amp; benchmark</a></div>
+          </article>
+        </div>
+        <details class="details">
+          <summary>Additional data analytics &amp; dashboard projects</summary>
+          <div class="compact">
+            <article class="card"><h3>Nutrain · Fitness analytics</h3><p>Synthetic data for 25 users over six months, with Tableau nutrition, training and progress dashboards.</p><div class="actions"><a href="https://github.com/riptron1274/Haed.github.io/tree/main/Projects/_Nutrain%20(Original)">Code &amp; dashboards</a></div></article>
+            <article class="card"><h3>Layoffs · SQL data cleaning</h3><p>Reproducible MySQL cleaning and exploratory analysis with aggregations and window functions.</p><div class="actions"><a href="https://github.com/riptron1274/Haed.github.io/tree/main/Projects/Layoffs%20Project">Code</a></div></article>
+            <article class="card"><h3>Parks &amp; Recreation · SQL</h3><p>Fictional relational dataset, joins, aggregations and SQL queries for organizational analysis.</p><div class="actions"><a href="https://github.com/riptron1274/Haed.github.io/tree/main/Projects/Parks%20and%20Rec">Code</a></div></article>
+            <article class="card"><h3>Airbnb · Market analysis</h3><p>Tableau dashboard exploring rental pricing, availability and listing attributes.</p><div class="actions"><a href="https://github.com/riptron1274/Haed.github.io/tree/main/Projects/Airbnb">Code &amp; dashboard</a></div></article>
           </div>
+        </details>
+      </section>
+
+      <section class="block" id="experience" aria-labelledby="experience-title">
+        <div class="heading">
+          <h2 id="experience-title">Experience &amp; research</h2>
+          <p>Connecting industrial reliability problems with optimization and analytical methods.</p>
+        </div>
+        <div class="experience">
+          <article class="card">
+            <p class="role">IMT Atlantique · Doctoral research</p>
+            <h3>Optimization &amp; analytics researcher</h3>
+            <ul>
+              <li>Developed MILP formulations for human–robot assembly-line balancing and production scheduling under resource, precedence, setup-time and equipment-availability constraints.</li>
+              <li>Integrated machine learning for cobot availability and explored adaptive decisions using heuristics and deep Q-learning.</li>
+              <li>Achieved 14–22% lower cycle times in computational experiments, distinct from real-world deployment.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="role">MAPNA · Industrial experience</p>
+            <h3>Data &amp; reliability engineer</h3>
+            <ul>
+              <li>Analyzed over 50,000 sensor and operating records to identify failure patterns and support condition monitoring.</li>
+              <li>Worked with maintenance, production and engineering teams to prioritize corrective actions and maintenance decisions.</li>
+              <li>Contributed to a 16% average reduction in unplanned downtime, measured quarterly over one year.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="skills" aria-labelledby="skills-title">
+        <div class="heading">
+          <h2 id="skills-title">Technical skills</h2>
+          <p>Methods and tools for industrial decision-making, from analysis to modeling.</p>
+        </div>
+        <div class="skill-grid">
+          <article class="card">
+            <h3>Operations research</h3>
+            <p>MILP, production planning, scheduling, assembly-line balancing, resource allocation, heuristics.</p>
+            <div class="tools"><span>Python</span><span>Gurobi</span><span>PuLP</span><span>SciPy / HiGHS</span></div>
+          </article>
+          <article class="card">
+            <h3>Reliability &amp; industrial AI</h3>
+            <p>Predictive maintenance, condition monitoring, reliability analysis, machine learning and failure-aware scheduling.</p>
+            <div class="tools"><span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>Deep Q-learning</span></div>
+          </article>
+          <article class="card">
+            <h3>Industrial data &amp; analytics</h3>
+            <p>Sensor and operational data, SQL analysis, KPI design, visualization and decision support.</p>
+            <div class="tools"><span>SQL</span><span>pandas</span><span>NumPy</span><span>Tableau</span></div>
+          </article>
+        </div>
+      </section>
+      <section class="block" aria-labelledby="education-title">
+        <div class="heading">
+          <h2 id="education-title">Education</h2>
+        </div>
+        <div class="education">
+          <div class="edu-row"><strong>PhD in Computer Science (2025)</strong><p>IMT Atlantique, France · Research in industrial engineering and operations research, focusing on human–robot assembly-line balancing.</p></div>
+          <div class="edu-row"><strong>MSc in Industrial Engineering</strong><p>Tarbiat Modares University</p></div>
+          <div class="edu-row"><strong>BSc in Electrical Engineering</strong><p>University of Tehran</p></div>
+        </div>
+      </section>
+    </div>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div>
+          <h2 id="contact-title">Let’s work on industrial decisions.</h2>
+          <p>Interested in reliability, predictive and prescriptive maintenance, operations research, optimization, production planning and applied industrial AI.</p>
+        </div>
+        <div class="buttons">
+          <a class="button" href="https://www.linkedin.com/in/htmoghaddam/">Connect on LinkedIn</a>
+          <a class="button secondary" href="https://github.com/riptron1274">View GitHub</a>
         </div>
       </div>
-
-        <!-- Project 3 -->
-        <div class="card proj">
-          <h3>Layoffs Dataset — SQL Data Cleaning & Exploratory Analysis</h3>
-          <p>
-            Cleaned and analyzed a layoffs dataset using <b>MySQL</b>. Built a reproducible
-            data-cleaning pipeline (deduplication, standardization, null handling, type conversion),
-            then performed exploratory analysis to identify layoff trends by company, industry,
-            country, and time.
-            </p>
-          <div class="meta">
-            <span>Tools: SQL (MySQL)</span>
-            <a href="https://github.com/riptron1274/Haed.github.io/tree/5334a5ffe89af45ef04b56241070162f41dca8fd/Projects/Layoffs%20Project" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-      </div>
-
-        <!-- Project 4 -->
-        <div class="card proj">
-        <h3>Airbnb Market Analysis Dashboard</h3>
-        <p>
-            Analyzed Airbnb listing data to understand pricing, availability, and demand patterns.
-            Built interactive dashboards to compare neighborhoods, room types, and market trends,
-            helping identify factors that influence rental performance and pricing decisions.
-        </p>
-        <div class="meta">
-            <span>Tools: Tableau</span>
-            <a href="https://github.com/riptron1274/Haed.github.io/tree/f64d55f80798e6295f2523a487f970beda963d1f/Projects/Airbnb" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://public.tableau.com/app/profile/haed.tavakkoli.moghaddam/viz/BuyandRentHomeinAirbnb/Dashboard1" target="_blank" rel="noopener">Dashboard</a>
-        </div>
-      </div>
-      <p class="muted" style="margin-top:10px;">
-        Tip: add screenshots inside each GitHub README so recruiters see results immediately.
-      </p>
     </section>
-
-    <!-- SKILLS -->
-    <section class="sec" id="skills">
-    <h2>Skills</h2>
-    <div class="grid">
-        <div class="card">
-        <strong>Data & Analytics</strong>
-        <div class="pillrow">
-            <span class="badge">SQL (joins, aggregations, window functions)</span>
-            <span class="badge">Python (pandas, NumPy)</span>
-            <span class="badge">Data cleaning & EDA</span>
-            <span class="badge">Predictive modeling</span>
-        </div>
-        </div>
-        <div class="card">
-        <strong>BI & Decision Support</strong>
-        <div class="pillrow">
-            <span class="badge">Tableau (dashboards & KPIs)</span>
-            <span class="badge">Business analysis</span>
-            <span class="badge">Stakeholder communication</span>
-            <span class="badge">Decision-support systems</span>
-        </div>
-        </div>
-    </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="sec" id="about">
-    <h2>About</h2>
-    <div class="card">
-        <p style="margin:0; color:#444;">
-        I am a Data Analyst / Business Analyst with a strong background in industrial
-        engineering and data-driven decision support. My experience spans SQL analytics,
-        Python-based data processing, predictive modeling, and dashboarding with Tableau.
-        <br/><br/>
-        I have worked on real-world operational and reliability problems, collaborating with
-        cross-functional stakeholders to translate analytical results into clear,
-        actionable recommendations. I am particularly interested in roles where data,
-        business understanding, and impact-driven analysis come together.
-        </p>
-    </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section class="sec" id="education">
-    <h2>Education</h2>
-    <div class="card">
-        <p style="margin:0; color:#444;">
-        <strong>PhD in Industrial Engineering</strong><br/>
-        IMT Atlantique, Nantes, France (2022–2025)<br/>
-        <span class="muted">
-            Data-driven optimization, predictive analytics, decision-support systems
-        </span>
-        <br/><br/>
-        <strong>M.Sc. in Industrial Engineering</strong><br/>
-        Tarbiat Modares University, Tehran, Iran (2018–2021)
-        <br/><br/>
-        <strong>B.Sc. in Electrical Engineering</strong><br/>
-        University of Tehran, Tehran, Iran (2012–2018)
-        </p>
-    </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="sec" id="contact">
-      <h2>Contact</h2>
-      <div class="card">
-        <p style="margin:0 0 8px; color:#444;">
-          Email: <a href="mailto:h.tavakkoli1994@gmail.com">h.tavakkoli1994@gmail.com</a><br/>
-          LinkedIn: <a href="https://www.linkedin.com/in/htmoghaddam/" target="_blank" rel="noopener">linkedin.com/in/htmoghaddam</a>
-        </p>
-        <p class="muted" style="margin:0;">Open to: Data Analyst • Business Analyst • BI Analyst</p>
-      </div>
-    </section>
-
-    <div class="footer">
-      <span>© <span id="y"></span> Haed Tavakkoli-Moghaddam</span>
-      <span class="muted">Built with GitHub Pages</span>
-    </div>
   </main>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
+  <footer>
+    <div class="wrap"><span>Haed Tavakkoli-Moghaddam · Nantes, France</span><span>Built with GitHub Pages</span></div>
+  </footer>
 </body>
 </html>
