@@ -8,6 +8,7 @@
   <meta property="og:title" content="Haed Tavakkoli-Moghaddam | Industrial Optimization &amp; Reliability">
   <meta property="og:description" content="Industrial decision support through optimization, reliability analysis and machine learning.">
   <meta name="theme-color" content="#122b34">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
     :root {
       color-scheme: light; --ink:#142e38; --muted:#49606a; --accent:#006751;
@@ -28,7 +29,7 @@
     header {position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
     .nav {min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
     .brand {display:flex;align-items:center;gap:10px;font-weight:750;color:var(--ink);text-decoration:none;font-size:15px}
-    .monogram {display:grid;place-items:center;width:37px;height:37px;border-radius:9px;color:white;background:var(--dark);font-size:13px;letter-spacing:.04em}
+    .brand-photo {display:block;width:40px;height:40px;flex:0 0 40px;object-fit:cover;object-position:50% 40%;border-radius:9px;background:var(--dark)}
     nav {display:flex;align-items:center;gap:22px;flex-wrap:wrap}
     nav a {color:var(--ink);font-size:14px;font-weight:650;text-decoration:none}
     nav a:hover {text-decoration:underline}
@@ -130,7 +131,7 @@
       nav {gap:16px;row-gap:7px}
       nav a {font-size:13px;min-height:30px;display:inline-flex;align-items:center}
       .brand {font-size:14px}
-      .monogram {height:30px;width:30px}
+      .brand-photo {height:32px;width:32px;flex-basis:32px}
       .hero {padding-top:35px}
       .hero-card {padding:20px}
       .metrics,.grid,.compact,.experience,.skill-grid {grid-template-columns:1fr}
@@ -149,7 +150,7 @@
   <a href="#main" class="skip">Skip to content</a>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#main"><span class="monogram" aria-hidden="true">HT</span>Haed Tavakkoli-Moghaddam</a>
+      <a class="brand" href="#main"><img class="brand-photo" src="profile-photo.png" width="40" height="40" alt="">Haed Tavakkoli-Moghaddam</a>
       <nav aria-label="Main navigation">
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
